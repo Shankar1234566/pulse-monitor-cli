@@ -1,5 +1,5 @@
 <<<<<<< HEAD
-﻿"""Rolling-window metric aggregation.
+"""Rolling-window metric aggregation.
 
 Three building blocks:
 
@@ -227,7 +227,7 @@ class MetricRegistry:
     def __len__(self) -> int:
         return len(self._windows)
 =======
-﻿from collections import deque
+from collections import deque
 from typing import Deque
 
 class RollingWindow:
