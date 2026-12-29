@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ﻿"""pulse-monitor-cli: threshold-based metric monitoring with rolling windows.
 
 Public API::
@@ -54,3 +55,6 @@ __all__ = [
     "SourceError",
     "StateError",
 ]
+=======
+﻿
+>>>>>>> origin/main

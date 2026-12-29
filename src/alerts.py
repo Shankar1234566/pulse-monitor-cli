@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ﻿"""Threshold alert rules with hysteresis and sustained-breach support.
 
 * :class:`AlertRule` - one declarative rule (metric, operator, threshold).
@@ -344,3 +345,20 @@ def parse_rule_spec(spec: str, *, path: str = "--rule") -> AlertRule:
         threshold=float(match.group("threshold")),
         severity=(match.group("severity") or "warning").lower(),
     )
+=======
+﻿from dataclasses import dataclass
+from typing import List
+
+@dataclass
+class AlertRule:
+    metric: str
+    threshold: float
+    operator: str = 'gt'
+    def triggered(self, value: float) -> bool:
+        if self.operator == 'gt': return value > self.threshold
+        if self.operator == 'lt': return value < self.threshold
+        return value == self.threshold
+
+def evaluate_rules(rules: List[AlertRule], metrics: dict) -> List[str]:
+    return [f'{r.metric} breached {r.operator} {r.threshold}' for r in rules if r.metric in metrics and r.triggered(metrics[r.metric])]
+>>>>>>> origin/main
