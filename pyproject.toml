@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pulse-monitor-cli"
+version = "1.0.0"
+description = "Threshold-based metric monitoring CLI with rolling-window aggregation, hysteresis alerting, JSON/TOML config and machine-readable reports."
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Dasari Bhavani Shankar" }]
+requires-python = ">=3.11"
+keywords = ["monitoring", "metrics", "alerts", "cli", "rolling-window", "sre"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: System Administrators",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: System :: Monitoring",
+]
+
+[project.urls]
+Homepage = "https://github.com/Shankar1234566/pulse-monitor-cli"
+Repository = "https://github.com/Shankar1234566/pulse-monitor-cli"
+Issues = "https://github.com/Shankar1234566/pulse-monitor-cli/issues"
+
+[project.scripts]
+pulse-monitor = "src.cli:run"
+
+[project.optional-dependencies]
+test = ["pytest>=8.0.0"]
+
+[tool.setuptools]
+packages = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"

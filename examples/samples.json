@@ -1,0 +1,10 @@
+[
+  { "metric": "cpu", "value": 42.5, "timestamp": 1700000000 },
+  { "metric": "cpu", "value": 61.0, "timestamp": 1700000001 },
+  { "metric": "cpu", "value": 93.5, "timestamp": 1700000002 },
+  { "metric": "cpu", "value": 95.0, "timestamp": 1700000003 },
+  { "metric": "memory", "value": 71.0, "timestamp": 1700000000 },
+  { "metric": "memory", "value": 88.5, "timestamp": 1700000003 },
+  { "metric": "disk", "value": 44.0, "timestamp": 1700000000 },
+  { "metric": "disk", "value": 8.5, "timestamp": 1700000003 }
+]
